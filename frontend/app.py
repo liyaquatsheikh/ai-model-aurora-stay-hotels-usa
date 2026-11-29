@@ -6,7 +6,7 @@ import streamlit as st
 # Backend address; override with the BACKEND_URL environment variable if needed
 BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:7860")
 
-st.set_page_config(page_title="AuroraStay Policy Assistant", page_icon="🏨", layout="wide")
+st.set_page_config(page_title="AuroraStay Policy Assistant", layout="wide")
 
 # ---------- Sidebar: retrieval and generation settings ----------
 with st.sidebar:
@@ -19,7 +19,7 @@ with st.sidebar:
     st.caption("Internal POC. Verify answers against the sources before quoting a guest.")
 
 # ---------- Main area ----------
-st.title("🏨 AuroraStay Policy Assistant")
+st.title("AuroraStay Policy Assistant")
 st.write("Ask about bookings, cancellations, refunds, charges, rooms, pets, parking, "
          "accessibility or guest conduct.")
 
